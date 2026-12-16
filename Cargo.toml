@@ -15,7 +15,6 @@ keywords = ["macro", "test", "test-driven", "test-helpers", "test-vectors"]
 
 [workspace.dependencies]
 # Internal crates
-assert_tv = { path = "assert_tv", version = "0.6.10" }
 assert_tv_macros = { path = "assert_tv_macros", version = "0.6.10" }
 
 # External crates
