@@ -2,7 +2,7 @@ name: Cargo
 
 on:
   push:
-    branches: [master]
+    branches: [master, main]
   pull_request:
   schedule:
     - cron: "12 04 * * MON"
